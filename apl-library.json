@@ -1,0 +1,20 @@
+{
+  "name": "py_expression_eval",
+  "package": "py-expression-eval",
+  "version": "1.0.0",
+  "title": "مكتبة py_expression_eval — مكتبة py_expression_eval للغة APL للغة APL",
+  "description": "مكتبة py_expression_eval للغة APL. كلمات عربية للغة APL تلف حزمة py_expression_eval.",
+  "entry": "py_expression_eval_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "py-expression-eval"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "py_expression_eval"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-py_expression_eval"
+}
